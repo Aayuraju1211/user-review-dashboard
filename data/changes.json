@@ -3025,5 +3025,77 @@
     "platform": "Google Play",
     "type": "added",
     "detected_at": "2026-11-01T09:53:08.071444+00:00"
+  },
+  {
+    "review_id": "c4183215-c384-4b84-99df-975620634df0",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-11-15T10:07:53.098884+00:00"
+  },
+  {
+    "review_id": "0a1f1d3c-6da5-47b5-9396-8e25ef4b4760",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-11-15T10:07:53.098884+00:00"
+  },
+  {
+    "review_id": "a2ab6964-f39d-49d2-8859-5285140471d1",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-11-15T10:07:53.098884+00:00"
+  },
+  {
+    "review_id": "4a3ca1f0-9b5e-41e5-a2ed-e59d6c6e62fc",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-11-15T10:07:53.098884+00:00"
+  },
+  {
+    "review_id": "afb84a60-94ef-4fab-9425-cee36ea5cf77",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-11-15T10:07:53.098884+00:00"
+  },
+  {
+    "review_id": "584ccd3a-443d-469b-8191-53596d5f4331",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-11-15T10:07:53.098884+00:00"
+  },
+  {
+    "review_id": "3a0270ca-6681-42aa-bd8d-b1a553b4ec30",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-11-15T10:07:53.098884+00:00"
+  },
+  {
+    "review_id": "ed65b644-de08-403c-a47d-db3899436daa",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-11-15T10:07:53.098884+00:00"
+  },
+  {
+    "review_id": "4261555f-7d9a-4d87-8d40-984fc33784f2",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-11-15T10:07:53.098884+00:00"
+  },
+  {
+    "review_id": "2c9e900e-f70d-4a22-956c-ce29e67c3651",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-11-15T10:07:53.098884+00:00"
+  },
+  {
+    "review_id": "ca1fdaa8-c60e-45a6-a439-1d513f7f78de",
+    "platform": "Google Play",
+    "type": "deleted",
+    "detected_at": "2026-11-15T10:07:53.098884+00:00"
+  },
+  {
+    "review_id": "14147641678",
+    "platform": "App Store",
+    "type": "deleted",
+    "detected_at": "2026-11-15T10:07:53.098884+00:00"
   }
 ]

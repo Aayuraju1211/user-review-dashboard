@@ -7403,5 +7403,177 @@
   "competitors": [],
   "sentiment": "positive",
   "labelled_by": "model:gemini/gemini-3.5-flash@p2"
+ },
+ "2c9e900e-f70d-4a22-956c-ce29e67c3651": {
+  "mentions": [
+   {
+    "theme": "hindi_medium",
+    "evidence": "hindi not supported"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [
+   "hindi_medium"
+  ],
+  "competitors": [],
+  "sentiment": "negative",
+  "labelled_by": "model:gemini/gemini-3.5-flash@p2"
+ },
+ "4261555f-7d9a-4d87-8d40-984fc33784f2": {
+  "mentions": [
+   {
+    "theme": "app_glitches",
+    "evidence": "showing that I'm switching the tab, but in actual I was not"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [],
+  "competitors": [],
+  "sentiment": "negative",
+  "labelled_by": "model:gemini/gemini-3.5-flash@p2"
+ },
+ "ed65b644-de08-403c-a47d-db3899436daa": {
+  "mentions": [
+   {
+    "theme": "app_crash",
+    "evidence": "app is not working since 3 days"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": {
+   "category": "locked_out",
+   "evidence": "app is not working since 3 days"
+  },
+  "segments": [],
+  "competitors": [],
+  "sentiment": "negative",
+  "labelled_by": "model:gemini/gemini-3.5-flash@p2"
+ },
+ "3a0270ca-6681-42aa-bd8d-b1a553b4ec30": {
+  "mentions": [
+   {
+    "theme": "web_parity",
+    "evidence": "csat practice test questions not available in pc"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [
+   "paid",
+   "desktop"
+  ],
+  "competitors": [],
+  "sentiment": "mixed",
+  "labelled_by": "model:gemini/gemini-3.5-flash@p2"
+ },
+ "584ccd3a-443d-469b-8191-53596d5f4331": {
+  "mentions": [
+   {
+    "theme": "ai_doubts",
+    "evidence": "excellent assist for my queries"
+   },
+   {
+    "theme": "responsive_team",
+    "evidence": "very good support for the such"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [],
+  "competitors": [],
+  "sentiment": "positive",
+  "labelled_by": "model:gemini/gemini-3.5-flash@p2"
+ },
+ "afb84a60-94ef-4fab-9425-cee36ea5cf77": {
+  "mentions": [
+   {
+    "theme": "ai_doubts",
+    "evidence": "best AI Tool for UPSC Aspirants"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [],
+  "competitors": [],
+  "sentiment": "positive",
+  "labelled_by": "model:gemini/gemini-3.5-flash@p2"
+ },
+ "4a3ca1f0-9b5e-41e5-a2ed-e59d6c6e62fc": {
+  "mentions": [
+   {
+    "theme": "ai_doubts",
+    "evidence": "AI-powered learning"
+   },
+   {
+    "theme": "eval_quality",
+    "evidence": "personalised feedback"
+   },
+   {
+    "theme": "study_modules",
+    "evidence": "structured practice"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [],
+  "competitors": [],
+  "sentiment": "positive",
+  "labelled_by": "model:gemini/gemini-3.5-flash@p2"
+ },
+ "a2ab6964-f39d-49d2-8859-5285140471d1": {
+  "mentions": [],
+  "low_context": true,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [
+   "other_exams",
+   "student"
+  ],
+  "competitors": [],
+  "sentiment": "positive",
+  "labelled_by": "model:gemini/gemini-3.5-flash@p2"
+ },
+ "0a1f1d3c-6da5-47b5-9396-8e25ef4b4760": {
+  "mentions": [
+   {
+    "theme": "ai_doubts",
+    "evidence": "Its AI feature is particularly impressive"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [
+   "other_exams"
+  ],
+  "competitors": [],
+  "sentiment": "positive",
+  "labelled_by": "model:gemini/gemini-3.5-flash@p2"
+ },
+ "c4183215-c384-4b84-99df-975620634df0": {
+  "mentions": [
+   {
+    "theme": "optional_subjects",
+    "evidence": "request team to add Agriculture optional"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [
+   "paid"
+  ],
+  "competitors": [],
+  "sentiment": "mixed",
+  "labelled_by": "model:gemini/gemini-3.5-flash@p2"
  }
 }

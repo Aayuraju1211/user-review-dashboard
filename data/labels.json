@@ -7575,5 +7575,140 @@
   "competitors": [],
   "sentiment": "mixed",
   "labelled_by": "model:gemini/gemini-3.5-flash@p2"
+ },
+ "20d24fed-29be-4bf4-9953-bb832054f05b": {
+  "mentions": [],
+  "low_context": true,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [],
+  "competitors": [],
+  "sentiment": "positive",
+  "labelled_by": "model:gemini/gemini-2.5-flash@p2"
+ },
+ "d4b2ca69-c2dc-48fb-a0c9-d1364545f6e2": {
+  "mentions": [
+   {
+    "theme": "current_affairs",
+    "evidence": "get all CA centrally there"
+   },
+   {
+    "theme": "pyq_practice",
+    "evidence": "all PYQs"
+   },
+   {
+    "theme": "mcq_quality",
+    "evidence": "topicwise practice questions"
+   },
+   {
+    "theme": "eval_quality",
+    "evidence": "handwritten question checking"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [],
+  "competitors": [],
+  "sentiment": "positive",
+  "labelled_by": "model:gemini/gemini-2.5-flash@p2"
+ },
+ "a4848828-3be2-4553-9e3e-ec542f91489f": {
+  "mentions": [
+   {
+    "theme": "current_affairs",
+    "evidence": "Daily current affairs"
+   },
+   {
+    "theme": "pyq_practice",
+    "evidence": "PYQs"
+   },
+   {
+    "theme": "mcq_quality",
+    "evidence": "topic-wise practice"
+   },
+   {
+    "theme": "ai_doubts",
+    "evidence": "AI doubt solving"
+   },
+   {
+    "theme": "study_modules",
+    "evidence": "structured lessons"
+   },
+   {
+    "theme": "easy_ui",
+    "evidence": "easy it is to navigate"
+   },
+   {
+    "theme": "daily_targets",
+    "evidence": "keep your preparation organized"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [],
+  "competitors": [],
+  "sentiment": "positive",
+  "labelled_by": "model:gemini/gemini-2.5-flash@p2"
+ },
+ "86287efb-e9f3-4a31-9bfa-62dc44d56314": {
+  "mentions": [
+   {
+    "theme": "daily_targets",
+    "evidence": "sending message for recall the practice"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [],
+  "competitors": [],
+  "sentiment": "positive",
+  "labelled_by": "model:gemini/gemini-2.5-flash@p2"
+ },
+ "d6c8d062-6908-46b8-b92a-c851f51a8842": {
+  "mentions": [
+   {
+    "theme": "paywall_limits",
+    "evidence": "sbe paise dene padenge kuch b free nhi h"
+   },
+   {
+    "theme": "content_gaps",
+    "evidence": "no notes for ncert"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [],
+  "competitors": [],
+  "sentiment": "negative",
+  "labelled_by": "model:gemini/gemini-2.5-flash@p2"
+ },
+ "091c5ad3-de11-49bf-b88d-b32ff4c5cf46": {
+  "mentions": [
+   {
+    "theme": "paywall_limits",
+    "evidence": "limited resources free"
+   }
+  ],
+  "low_context": false,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [],
+  "competitors": [],
+  "sentiment": "mixed",
+  "labelled_by": "model:gemini/gemini-2.5-flash@p2"
+ },
+ "2bcf0f79-93b2-4219-a443-31db6a876e89": {
+  "mentions": [],
+  "low_context": true,
+  "rating_mismatch": false,
+  "critical": null,
+  "segments": [],
+  "competitors": [],
+  "sentiment": "positive",
+  "labelled_by": "model:gemini/gemini-2.5-flash@p2"
  }
 }

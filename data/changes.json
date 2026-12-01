@@ -3097,5 +3097,47 @@
     "platform": "App Store",
     "type": "deleted",
     "detected_at": "2026-11-15T10:07:53.098884+00:00"
+  },
+  {
+    "review_id": "2bcf0f79-93b2-4219-a443-31db6a876e89",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-12-01T20:07:12.159790+00:00"
+  },
+  {
+    "review_id": "091c5ad3-de11-49bf-b88d-b32ff4c5cf46",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-12-01T20:07:12.159790+00:00"
+  },
+  {
+    "review_id": "d6c8d062-6908-46b8-b92a-c851f51a8842",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-12-01T20:07:12.159790+00:00"
+  },
+  {
+    "review_id": "86287efb-e9f3-4a31-9bfa-62dc44d56314",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-12-01T20:07:12.159790+00:00"
+  },
+  {
+    "review_id": "a4848828-3be2-4553-9e3e-ec542f91489f",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-12-01T20:07:12.159790+00:00"
+  },
+  {
+    "review_id": "d4b2ca69-c2dc-48fb-a0c9-d1364545f6e2",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-12-01T20:07:12.159790+00:00"
+  },
+  {
+    "review_id": "20d24fed-29be-4bf4-9953-bb832054f05b",
+    "platform": "Google Play",
+    "type": "added",
+    "detected_at": "2026-12-01T20:07:12.159790+00:00"
   }
 ]
